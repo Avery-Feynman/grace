@@ -1,0 +1,1 @@
+try{if(JSON.parse(localStorage.getItem('red-letter-v1'))?.preferences?.appearance==='light')document.body.dataset.appearance='light'}catch{}

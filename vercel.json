@@ -1,0 +1,24 @@
+{
+  "rewrites": [
+    {
+      "source": "/audio/v1/:path*",
+      "destination": "https://grace.feynmanstudio.com/audio/v1/:path*"
+    },
+    {
+      "source": "/privacy",
+      "destination": "/privacy.html"
+    },
+    {
+      "source": "/privacy/",
+      "destination": "/privacy.html"
+    },
+    {
+      "source": "/contact",
+      "destination": "/privacy.html"
+    },
+    {
+      "source": "/contact/",
+      "destination": "/privacy.html"
+    }
+  ]
+}
